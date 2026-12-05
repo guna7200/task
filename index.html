@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GraceSoft | Cloud Hotel Management Software for US Properties</title>
+  <meta name="description" content="All-in-one cloud PMS, Booking Engine, Channel Manager, Front Desk Operations, Analytics, and Payments built for US hotel owners and operators." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand" aria-label="GraceSoft Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <rect x="3" y="4" width="18" height="16" rx="3" stroke="currentColor" stroke-width="2.2"/>
+            <path d="M7 9H17M7 13H12M7 17H10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <circle cx="16.5" cy="15" r="2.2" fill="#F59E0B"/>
+          </svg>
+        </span>
+        <span class="brand-text">Grace<strong>Soft</strong></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#features">Features</a>
+        <a href="#benefits">Benefits</a>
+        <a href="#why-us">Why Choose Us</a>
+        <a href="#cta">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#cta" class="btn btn-ghost hide-mobile">Contact Us</a>
+        <button type="button" class="btn btn-primary open-demo-modal">Book a Demo</button>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#features" class="mobile-link">Features</a>
+      <a href="#benefits" class="mobile-link">Benefits</a>
+      <a href="#why-us" class="mobile-link">Why Choose Us</a>
+      <a href="#cta" class="mobile-link">Contact Us</a>
+      <button type="button" class="btn btn-primary btn-full open-demo-modal">Book a Demo</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            Built for US Independent Hotels, Motels &amp; Resorts
+          </div>
+          <h1>Run Your Entire Hotel from One Unified Cloud Platform</h1>
+          <p class="hero-sub">
+            Simplify front desk operations, sync OTAs in real time, and grow commission-free direct bookings. Everything US hotel owners and operators need—in one intuitive dashboard.
+          </p>
+          <div class="hero-ctas">
+            <button type="button" class="btn btn-primary btn-lg open-demo-modal">
+              Book a Demo
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <a href="#features" class="btn btn-outline btn-lg">Explore Features</a>
+          </div>
+          <div class="hero-trust">
+            <div class="trust-item">
+              <strong>99.9%</strong>
+              <span>Cloud Uptime</span>
+            </div>
+            <div class="trust-divider"></div>
+            <div class="trust-item">
+              <strong>0%</strong>
+              <span>Direct Booking Fee</span>
+            </div>
+            <div class="trust-divider"></div>
+            <div class="trust-item">
+              <strong>24/7</strong>
+              <span>US-Based Support</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product UI Visual Mockup -->
+        <div class="hero-visual" aria-label="GraceSoft PMS Dashboard Preview">
+          <div class="dashboard-card">
+            <div class="dash-topbar">
+              <div class="dash-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="dash-title">GraceSoft Cloud PMS — Live Property View</span>
+              <span class="dash-badge">● Synced</span>
+            </div>
+
+            <div class="dash-kpis">
+              <div class="kpi-box">
+                <span class="kpi-label">Occupancy</span>
+                <strong class="kpi-value">88.4%</strong>
+                <span class="kpi-delta positive">+6.2% vs last wk</span>
+              </div>
+              <div class="kpi-box">
+                <span class="kpi-label">ADR</span>
+                <strong class="kpi-value">$184</strong>
+                <span class="kpi-delta positive">+$14 direct</span>
+              </div>
+              <div class="kpi-box">
+                <span class="kpi-label">RevPAR</span>
+                <strong class="kpi-value">$162.6</strong>
+                <span class="kpi-delta neutral">14 Check-ins today</span>
+              </div>
+            </div>
+
+            <div class="dash-section-label">Front Desk &amp; Tape Chart</div>
+            <div class="dash-rows">
+              <div class="dash-row">
+                <div class="room-info">
+                  <span class="room-num">Rm 204</span>
+                  <div>
+                    <strong>J. Miller — King Suite</strong>
+                    <small>Direct Booking • Paid in Full</small>
+                  </div>
+                </div>
+                <span class="status-pill status-checked">Checked In</span>
+              </div>
+              <div class="dash-row">
+                <div class="room-info">
+                  <span class="room-num">Rm 312</span>
+                  <div>
+                    <strong>S. Patel — Double Queen</strong>
+                    <small>Expedia • Express Check-In</small>
+                  </div>
+                </div>
+                <span class="status-pill status-ready">Ready</span>
+              </div>
+              <div class="dash-row">
+                <div class="room-info">
+                  <span class="room-num">Rm 108</span>
+                  <div>
+                    <strong>R. Davis — Deluxe King</strong>
+                    <small>Booking.com • Card Verified</small>
+                  </div>
+                </div>
+                <span class="status-pill status-clean">Housekeeping</span>
+              </div>
+            </div>
+
+            <div class="dash-footer">
+              <span>Channels Active: <strong>Expedia</strong> • <strong>Booking.com</strong> • <strong>Airbnb</strong> • <strong>Direct Web</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Property Types Strip -->
+    <section class="property-strip">
+      <div class="container strip-inner">
+        <span class="strip-label">Trusted across the United States by:</span>
+        <div class="strip-items">
+          <span>Independent Hotels</span>
+          <span>Boutique Resorts</span>
+          <span>Motels &amp; Inns</span>
+          <span>Extended Stay</span>
+          <span>Bed &amp; Breakfasts</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Features (6 Core Modules) -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Product Features</span>
+          <h2>Everything You Need to Operate &amp; Grow Your Property</h2>
+          <p>Six integrated modules designed to replace fragmented spreadsheets and legacy systems with one seamless workflow.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M3 21H21M5 21V7L13 3V21M19 21V11L13 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M9 9V9.01M9 13V13.01M9 17V17.01" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Property Management System (PMS)</h3>
+            <p>Centralize reservations, room inventory, guest profiles, and housekeeping status in a single cloud workspace accessible from anywhere.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="4" width="18" height="16" rx="2.5" stroke="currentColor" stroke-width="2"/>
+                <path d="M3 9H21M8 14H12M15 14H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Direct Booking Engine</h3>
+            <p>Turn website visitors into commission-free guests with a mobile-first booking flow, promo codes, and instant confirmation emails.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M7 10L3 14L7 18M17 6L21 10L17 14M21 10H9M3 14H15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Channel Manager</h3>
+            <p>Automatically sync rates and availability in real time across Expedia, Booking.com, Airbnb, and GDS—eliminating double bookings.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="2"/>
+                <path d="M4 20C4 16.6863 7.58172 14 12 14C16.4183 14 20 16.6863 20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Front Desk Operations</h3>
+            <p>Speed up check-ins and check-outs with drag-and-drop room assignment, digital registration cards, and keycard integration.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M4 20V14M10 20V8M16 20V11M22 20V4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Reports &amp; Analytics</h3>
+            <p>Track RevPAR, ADR, occupancy trends, and automated night audits with exportable financial and tax reports built for US accounting.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <rect x="2" y="5" width="20" height="14" rx="2.5" stroke="currentColor" stroke-width="2"/>
+                <path d="M2 10H22M6 15H10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Payment Integration</h3>
+            <p>Process credit cards, contactless payments, pre-authorizations, and automated guest folios with PCI-DSS compliant security.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Benefits -->
+    <section class="section section-alt" id="benefits">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Key Benefits</span>
+          <h2>Built to Simplify Daily Work &amp; Maximize Revenue</h2>
+          <p>See how GraceSoft transforms everyday hotel operations for owners, general managers, and front desk teams.</p>
+        </div>
+
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <div class="benefit-metric">3+ hrs<span>/day saved</span></div>
+            <h3>Faster Front Desk Turnaround</h3>
+            <p>Automate repetitive check-in paperwork, night audits, and housekeeping updates so your staff can focus on guest hospitality.</p>
+            <ul class="benefit-list">
+              <li>1-click group &amp; individual check-in</li>
+              <li>Live housekeeping room-ready alerts</li>
+              <li>Automated guest pre-arrival emails</li>
+            </ul>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-metric">Zero<span>overbookings</span></div>
+            <h3>Stress-Free Booking Management</h3>
+            <p>Every reservation—whether walk-in, phone, website, or OTA—updates your master inventory in under two seconds.</p>
+            <ul class="benefit-list">
+              <li>Instant 2-way OTA rate &amp; inventory sync</li>
+              <li>Unified calendar for all room types</li>
+              <li>Automated cancellation &amp; no-show rules</li>
+            </ul>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-metric">+28%<span>direct bookings</span></div>
+            <h3>Higher Profit Margins</h3>
+            <p>Reduce reliance on high-commission OTAs by capturing more direct reservations and automating room upgrades at checkout.</p>
+            <ul class="benefit-list">
+              <li>Zero commission on website bookings</li>
+              <li>Built-in seasonal &amp; weekend rate rules</li>
+              <li>Transparent PCI-compliant card billing</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section section-dark" id="why-us">
+      <div class="container">
+        <div class="why-grid">
+          <div class="why-intro">
+            <span class="section-tag section-tag-light">Why Choose GraceSoft</span>
+            <h2>A Hospitality Partner That Works as Hard as You Do</h2>
+            <p>Legacy software slows down your front desk with clunky screens and surprise fees. GraceSoft is engineered for modern US hoteliers who want speed, reliability, and human support.</p>
+            <button type="button" class="btn btn-amber btn-lg open-demo-modal">Schedule a Live Walkthrough</button>
+          </div>
+
+          <div class="why-cards">
+            <div class="why-item">
+              <div class="why-num">01</div>
+              <div>
+                <h3>24/7 US-Based Onboarding &amp; Support</h3>
+                <p>Talk directly to hospitality software specialists by phone, chat, or email—never get stuck in an automated ticket queue.</p>
+              </div>
+            </div>
+            <div class="why-item">
+              <div class="why-num">02</div>
+              <div>
+                <h3>Go Live in 48 Hours</h3>
+                <p>We migrate your existing reservations, guest history, and room setups with zero disruption to your front desk.</p>
+              </div>
+            </div>
+            <div class="why-item">
+              <div class="why-num">03</div>
+              <div>
+                <h3>Transparent Flat Monthly Pricing</h3>
+                <p>No hidden setup traps, no per-booking commissions on direct reservations, and predictable scaling as you add rooms.</p>
+              </div>
+            </div>
+            <div class="why-item">
+              <div class="why-num">04</div>
+              <div>
+                <h3>Works on Any Device, Anywhere</h3>
+                <p>Check occupancy, approve rates, or manage check-ins from your desktop, tablet, or smartphone on the go.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Call-to-Action -->
+    <section class="section cta-section" id="cta">
+      <div class="container">
+        <div class="cta-box">
+          <div class="cta-text">
+            <span class="section-tag">Get Started Today</span>
+            <h2>Ready to Upgrade Your Hotel Management?</h2>
+            <p>Book a personalized 20-minute demo with our US hospitality team and see how GraceSoft fits your property.</p>
+          </div>
+          <div class="cta-actions">
+            <button type="button" class="btn btn-primary btn-lg open-demo-modal">Book a Demo</button>
+            <a href="mailto:sales@gracesoft.example.com" class="btn btn-outline btn-lg">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="brand brand-light">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <rect x="3" y="4" width="18" height="16" rx="3" stroke="currentColor" stroke-width="2.2"/>
+              <path d="M7 9H17M7 13H12M7 17H10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+              <circle cx="16.5" cy="15" r="2.2" fill="#F59E0B"/>
+            </svg>
+          </span>
+          <span class="brand-text">Grace<strong>Soft</strong></span>
+        </a>
+        <p>Cloud Hotel Management Software built for independent hotels, motels, and boutique resorts across the United States.</p>
+      </div>
+      <div>
+        <h4>Platform</h4>
+        <ul>
+          <li><a href="#features">Cloud PMS</a></li>
+          <li><a href="#features">Booking Engine</a></li>
+          <li><a href="#features">Channel Manager</a></li>
+          <li><a href="#features">Payments &amp; Reports</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#benefits">Key Benefits</a></li>
+          <li><a href="#why-us">Why Choose Us</a></li>
+          <li><a href="#cta">Contact Sales</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>US Support</h4>
+        <ul>
+          <li>24/7 Hospitality Desk</li>
+          <li>(800) 555-0194</li>
+          <li>support@gracesoft.example.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 GraceSoft Hospitality Solutions. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Demo Request Modal -->
+  <div class="modal-backdrop" id="demoModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close modal">&times;</button>
+      <h3 id="modalTitle">Book Your GraceSoft Demo</h3>
+      <p class="modal-sub">See how our PMS, Booking Engine, and Channel Manager work together for your property.</p>
+      <form id="demoForm">
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" placeholder="e.g., Alex Morgan" required />
+        </div>
+        <div class="form-group">
+          <label for="propertyName">Hotel / Property Name</label>
+          <input type="text" id="propertyName" placeholder="e.g., Harborview Inn" required />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="workEmail">Work Email</label>
+            <input type="email" id="workEmail" placeholder="alex@harborviewinn.com" required />
+          </div>
+          <div class="form-group">
+            <label for="roomCount">Total Rooms</label>
+            <select id="roomCount">
+              <option value="1-25">1 – 25 Rooms</option>
+              <option value="26-75" selected>26 – 75 Rooms</option>
+              <option value="76-150">76 – 150 Rooms</option>
+              <option value="150+">150+ Rooms</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full btn-lg">Request Demo</button>
+      </form>
+      <div class="form-success" id="formSuccess" hidden>
+        <strong>Demo Request Received!</strong>
+        <p>Our US onboarding team will reach out within 2 business hours to confirm your walkthrough time.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
