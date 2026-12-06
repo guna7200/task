@@ -32,6 +32,7 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
@@ -41,7 +42,7 @@ body {
   background: var(--white);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 h1, h2, h3, h4 {
@@ -255,6 +256,11 @@ a {
   gap: 48px;
 }
 
+.hero-content,
+.hero-visual {
+  min-width: 0;
+}
+
 .eyebrow {
   display: inline-flex;
   align-items: center;
@@ -268,6 +274,7 @@ a {
   border-radius: 999px;
   margin-bottom: 20px;
   box-shadow: var(--shadow-sm);
+  max-width: 100%;
 }
 
 .eyebrow-dot {
@@ -275,6 +282,7 @@ a {
   height: 8px;
   border-radius: 50%;
   background: var(--amber-500);
+  flex-shrink: 0;
 }
 
 .hero h1 {
@@ -337,6 +345,7 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 10px;
   padding: 12px 18px;
   background: var(--navy-900);
   color: var(--white);
@@ -346,6 +355,7 @@ a {
 .dash-dots {
   display: flex;
   gap: 6px;
+  flex-shrink: 0;
 }
 
 .dash-dots span {
@@ -358,12 +368,18 @@ a {
 .dash-title {
   font-weight: 500;
   opacity: 0.9;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .dash-badge {
   color: #34D399;
   font-weight: 600;
   font-size: 0.75rem;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .dash-kpis {
@@ -940,6 +956,33 @@ a {
 }
 
 @media (max-width: 640px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .nav-inner {
+    height: 64px;
+  }
+
+  .brand {
+    font-size: 1.15rem;
+    gap: 8px;
+  }
+
+  .brand-mark {
+    width: 34px;
+    height: 34px;
+  }
+
+  .nav-actions {
+    gap: 8px;
+  }
+
+  .nav-actions .btn-primary {
+    padding: 8px 12px;
+    font-size: 0.82rem;
+  }
+
   .nav-links,
   .hide-mobile {
     display: none;
@@ -950,11 +993,34 @@ a {
   }
 
   .hero {
-    padding: 44px 0 56px;
+    padding: 36px 0 48px;
+  }
+
+  .hero-grid {
+    gap: 32px;
+  }
+
+  .eyebrow {
+    font-size: 0.76rem;
+    padding: 5px 11px;
+  }
+
+  .hero-sub {
+    font-size: 0.98rem;
+    margin-bottom: 24px;
+  }
+
+  .hero-ctas {
+    flex-direction: column;
+    margin-bottom: 28px;
+  }
+
+  .hero-ctas .btn {
+    width: 100%;
   }
 
   .hero-trust {
-    gap: 16px;
+    gap: 16px 24px;
     flex-wrap: wrap;
   }
 
@@ -962,13 +1028,31 @@ a {
     display: none;
   }
 
+  .dash-dots {
+    display: none;
+  }
+
+  .dash-topbar {
+    padding: 10px 14px;
+  }
+
   .dash-kpis {
     grid-template-columns: 1fr;
+    padding: 14px;
+  }
+
+  .dash-rows {
+    padding: 0 14px 14px;
   }
 
   .dash-row {
     flex-direction: column;
     align-items: flex-start;
+  }
+
+  .strip-items {
+    gap: 10px 18px;
+    font-size: 0.85rem;
   }
 
   .features-grid,
@@ -979,10 +1063,39 @@ a {
   }
 
   .section {
-    padding: 60px 0;
+    padding: 52px 0;
+  }
+
+  .section-header {
+    margin-bottom: 36px;
+  }
+
+  .feature-card,
+  .benefit-card {
+    padding: 22px;
+  }
+
+  .why-item {
+    padding: 18px;
+    gap: 14px;
   }
 
   .cta-box {
-    padding: 28px 22px;
+    padding: 26px 20px;
+  }
+
+  .cta-actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .cta-actions .btn {
+    width: 100%;
+  }
+
+  .modal-card {
+    padding: 24px 18px;
+    max-height: 90vh;
+    overflow-y: auto;
   }
 }
