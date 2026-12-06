@@ -151,6 +151,7 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 20px;
   height: 74px;
 }
 
@@ -161,6 +162,7 @@ a {
   font-family: var(--font-display);
   font-size: 1.35rem;
   color: var(--navy-900);
+  flex-shrink: 0;
 }
 
 .brand-mark {
@@ -185,9 +187,13 @@ a {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 32px;
+  gap: 28px;
   font-weight: 500;
   font-size: 0.95rem;
+}
+
+.nav-links a {
+  white-space: nowrap;
 }
 
 .nav-links a:hover {
@@ -198,6 +204,7 @@ a {
   display: flex;
   align-items: center;
   gap: 12px;
+  flex-shrink: 0;
 }
 
 .mobile-menu-btn {
@@ -934,6 +941,15 @@ a {
 
 /* Responsive Breakpoints */
 @media (max-width: 960px) {
+  .nav-links,
+  .hide-mobile {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: flex;
+  }
+
   .hero-grid,
   .why-grid {
     grid-template-columns: 1fr;
